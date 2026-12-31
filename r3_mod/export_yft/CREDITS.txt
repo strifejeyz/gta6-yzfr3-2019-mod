@@ -1,5 +1,10 @@
-Based on "2019 YAMAHA YZF-R3" by dragos12_ (https://sketchfab.com/dragos12_)
-Source: https://sketchfab.com/3d-models/2019-yamaha-yzf-r3-14bdccac085449a8a31df2410bd1129e
-License: CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)
+Based on "2019 YAMAHA YZF-R3" by dragos12_
+Model:   https://sketchfab.com/3d-models/2019-yamaha-yzf-r3-14bdccac085449a8a31df2410bd1129e
+Author:  https://sketchfab.com/dragos12_
+Licence: listed as CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+The model's page also says it was made by Milestone for the video game "Ride 4", so the licence may
+not be valid. This mod is for personal testing only: do not upload or share it.
+
 Changes: bike stand and duplicate glass removed; split into moving parts; skeleton, collision and
 detail levels added; textures resized and converted to DDS; materials rebuilt.

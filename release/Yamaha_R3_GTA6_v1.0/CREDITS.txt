@@ -1,11 +1,17 @@
 GTA 6 version by GrayFox
 
-Based on a Yamaha R3 model downloaded from Sketchfab. Its page says the model was made by Milestone
-for the video game "Ride 4", so this package is for personal testing only: do not upload or share it.
+Based on "2019 YAMAHA YZF-R3" by dragos12_
+Model:   https://sketchfab.com/3d-models/2019-yamaha-yzf-r3-14bdccac085449a8a31df2410bd1129e
+Author:  https://sketchfab.com/dragos12_
+Licence: listed as CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 
-Changes: split into moving parts; skeleton, collision and detail levels added; grips, mudguard and
-forks moved to fit the game; exhaust, swingarm and forks recoloured; instrument display and windshield
-rebuilt; bodywork set up to use the game's own paint; converted to a GTA 6 add-on motorcycle.
+The model's page also says it was made by Milestone for the video game "Ride 4", so the licence may
+not be valid. This mod is for personal testing only: do not upload or share it.
+
+Changes: bike stand and duplicate glass removed; split into moving parts; skeleton, collision and
+detail levels added; grips, mudguard and forks moved to fit the game; exhaust, swingarm and forks
+recoloured; textures resized and converted; materials, instrument display and windshield rebuilt;
+bodywork set up to use the game's own paint; converted to a GTA 6 add-on motorcycle.
 
 Converted with OpenSix, Blender and Sollumz.
 Unofficial fan-made mod. Not affiliated with or endorsed by Yamaha, Milestone, Rockstar Games or Take-Two.

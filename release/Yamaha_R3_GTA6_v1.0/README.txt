@@ -41,4 +41,4 @@ GOOD TO KNOW
 - Works next to the Ninja H2 mod.
 - Made and tested on one PC with Vodka Continued, game version 1.0.2.1.
 
-Credits: see CREDITS.txt.
+Credits and licence: see CREDITS.txt.
