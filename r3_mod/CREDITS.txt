@@ -1,0 +1,5 @@
+Based on "2019 YAMAHA YZF-R3" by dragos12_ (https://sketchfab.com/dragos12_)
+Source: https://sketchfab.com/3d-models/2019-yamaha-yzf-r3-14bdccac085449a8a31df2410bd1129e
+License: CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)
+Changes: bike stand and duplicate glass removed; split into moving parts; skeleton, collision and
+detail levels added; textures resized and converted to DDS; materials rebuilt.

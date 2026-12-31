@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "id": "09a05290-0133-4380-984b-4fb4d1879b8c",
+  "name": "Yamaha R3",
+  "version": "1.0",
+  "author": "GrayFox",
+  "description": "Adds the Yamaha R3 motorcycle. After installing, open the console in story mode and type: veh yzfr3",
+  "game": "gta6",
+  "minOpenSix": "0.9.1",
+  "items": [ { "type": "vehicle", "file": "content/yzfr3.o6veh" } ]
+}

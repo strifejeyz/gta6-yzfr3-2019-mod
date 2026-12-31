@@ -1,0 +1,13 @@
+# Blender's automatic backups
+*.blend1
+*.blend2
+# Port working files: made again by each port. The finished pack is kept.
+/r3_mod/port/*
+!/r3_mod/port/*.o6veh
+# Tools, manual backups, local settings and caches
+/tools/
+/backups/
+/.claude/settings.local.json
+__pycache__/
+# A copy for building the package
+/release/package/content/

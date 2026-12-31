@@ -1,0 +1,11 @@
+GTA 6 version by GrayFox
+
+Based on a Yamaha R3 model downloaded from Sketchfab. Its page says the model was made by Milestone
+for the video game "Ride 4", so this package is for personal testing only: do not upload or share it.
+
+Changes: split into moving parts; skeleton, collision and detail levels added; grips, mudguard and
+forks moved to fit the game; exhaust, swingarm and forks recoloured; instrument display and windshield
+rebuilt; bodywork set up to use the game's own paint; converted to a GTA 6 add-on motorcycle.
+
+Converted with OpenSix, Blender and Sollumz.
+Unofficial fan-made mod. Not affiliated with or endorsed by Yamaha, Milestone, Rockstar Games or Take-Two.

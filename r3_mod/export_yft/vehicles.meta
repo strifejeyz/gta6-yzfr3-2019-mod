@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Minimal: names the model and its class for the GTA VI porter. Not a complete GTA V vehicles.meta. -->
+<CVehicleModelInfo__InitDataList>
+  <InitDatas>
+    <Item>
+      <modelName>yzfr3</modelName>
+      <txdName>yzfr3</txdName>
+      <handlingId>YZFR3</handlingId>
+      <gameName>YZFR3</gameName>
+      <vehicleMakeName>YAMAHA</vehicleMakeName>
+      <type>VEHICLE_TYPE_BIKE</type>
+      <vehicleClass>VC_MOTORCYCLE</vehicleClass>
+    </Item>
+  </InitDatas>
+</CVehicleModelInfo__InitDataList>
