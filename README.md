@@ -4,6 +4,15 @@
 
 An add-on motorcycle for GTA 6 story mode, by GrayFox. It has its own spawn name, spawns in random colours and can be painted in the shop.
 
+![Yamaha R3, right side](screenshots/3.png)
+
+| | |
+|---|---|
+| ![Front](screenshots/2.png) | ![Left side](screenshots/1.png) |
+| ![Parked, side view](screenshots/6.png) | ![Parked, front view](screenshots/5.png) |
+
+![Cockpit](screenshots/4.png)
+
 ## Download
 
 **[Yamaha_R3_GTA6_v1.0.zip](release/Yamaha_R3_GTA6_v1.0.zip)** (sign in to GitHub, open the file and click the download button)
@@ -33,6 +42,7 @@ To remove it, open **Tools > Installed GTA VI packages** in OpenSix. The README 
 | `source` | The instrument display picture |
 | `scripts` | The build steps, numbered in order (Blender, Sollumz and OpenSix) |
 | `r3_mod` | The rigged Blender file, textures, export and finished vehicle pack |
+| `screenshots` | In-game pictures of the bike |
 
 The original downloaded model isn't included, so `1_build_rig.py` can't be run from this repo alone. The later steps work on `r3_mod/r3_rigged.blend`. The scripts were written for one PC and have fixed paths, so change those before running them.
 
